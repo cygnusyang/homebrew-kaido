@@ -1,7 +1,7 @@
 # homebrew-kaidoplan
 
-Homebrew tap for [KaidoPlan](https://ai.cygnusyang.top/kaidoplan/), a project planning
-workbench for AI coding agents.
+Homebrew tap for [KaidoPlan](https://kaidoplan.cygnusyang.top/), a project planning
+workbench for AI coding agents. [Guides](https://kaidoplan.cygnusyang.top/guides.html).
 
 ## Install
 
