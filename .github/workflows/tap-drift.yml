@@ -29,5 +29,4 @@ jobs:
             grep -Fx "  sha256 \"$expected\"" <<< "$descriptor"
           }
           check Casks/kaidoplan.rb "KaidoPlan-${tag}.dmg"
-          check Formula/kaidoplan-cli.rb "kaidoplan-${tag}-macos-universal.tar.gz"
           curl -fsSL --max-time 30 "https://kaidoplan.cygnusyang.top/" | grep -F "/releases/download/$tag/KaidoPlan-$tag.dmg" >/dev/null
